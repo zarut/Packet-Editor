@@ -1,0 +1,18 @@
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\Xiah Packet Editor.exe
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\Xiah Packet Editor.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\Be.Windows.Forms.HexBox.dll
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\Be.Windows.Forms.HexBox.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\Be.Windows.Forms.HexBox.xml
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah_Packet_Editor.Properties.Resources.resources
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah Packet Editor.exe
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah Packet Editor.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\XiahApi.dll
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\XiahApi.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah_Packet_Editor.FindProc.resources
+c:\users\omistaja\documents\visual studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah_Packet_Editor.MainGui.resources
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah_Packet_Editor.AddItemForm.resources
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\Xiah_Packet_Editor.AddMonsterForm.resources
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\bin\Debug\Xiah Packet Editor.exe.config
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\Xiah Packet Editor\Xiah Packet Editor\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog

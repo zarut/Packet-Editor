@@ -1,0 +1,6 @@
+[ItemData]
+Items=stone,True,False;crystal,True,False;jewel,True,False;book,True,False;mirror,True,False;plaster,False,True;part,False,True;bead,True,False;store,False,False;decoction,False,True;Platycodon,False,True;blood stone,False,False;wreed,False,True;potion,False,False;jade,True,False;recipe,True,False;water,False,True;Absorption,False,False;shadow,False,True;poison,True,False;power,False,True;infinita,True,False;Regno,True,False;Geniture,True,False;mystery,True,False;piece of wood,False,True;
+Plus=3
+SlvI=4
+MaxRange=500
+UsePet=False
